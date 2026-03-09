@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset ="UTF-8">
+    <title>"Como fazer um pudim delicioso"</title>
+</head>
+<body>
+      
+    <h1 Pudim style="color: rgb(153, 134, 49); font-size: 30px;">Pudim</h1>
+    <p style="color: rgb(27, 95, 49); font-size: 16px;">Pudim de leite condensado</p></p>
+
+    <ul>
+        <li>Primeiro, bata bem 3 ovos no liquidificador.</li>
+        <li>Acrescente 1 lata de leite condensado e o mesma quanti. para leite, e bata novamente.</li>
+        <li>Para a calda, Derreta uma xícara de açúcar na panela até ficar moreno </li>
+        <li>Acrescente meia xícara de água e deixe engrossar.</li>
+        <li>Coloque em uma forma redonda e despeje a massa do pudim por cima. </li>
+        <li>Asse em forno médio por 45 minutos, com a assadeira redonda dentro de uma maior com água.</li>
+        <li>Espete um garfo para ver se está bem assado.</li>
+        <li>Deixe esfriar e desenforme.</li>
+
+     <img src="https://static.itdg.com.br/images/640-360/d1307a2e17cda187df76b78cfd3ac464/shutterstock-2322251819-1-.jpg" alt="Descrição da imagem">
+
+    </ul>
+    <a href=https://www.tudogostoso.com.br/receita/31593-pudim-de-leite-condensado.html>Acesse a receita completa com vídeo</a>
+    
+</html>
